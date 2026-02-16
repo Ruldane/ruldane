@@ -85,7 +85,6 @@ I build production apps at Thermo Fisher Scientific while pushing the boundaries
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ruldane&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=C9D1D9" alt="GitHub Stats" />
 <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ruldane&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=FF6B6B&currStreakLabel=6C63FF" alt="GitHub Streak" />
 </p>
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ruldane&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=C9D1D9" alt="Top Languages" />
 </div>
 
 <!-- Activity Graph -->
