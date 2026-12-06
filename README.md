@@ -123,7 +123,7 @@ APIs, React + FastAPI web apps and scripts, on the AI engines you configure.
 </td>
 <td width="50%" valign="top">
 
-### 📄 Resume Studio *(private)*
+### 📄 [Resume Studio](https://github.com/Ruldane/resume-studio)
 An evidence-led CV and application studio: every change the AI proposes to a tailored CV must cite a confirmed fact, a hard two-page limit is
 measured on the real layout, and an MCP server lets an agent drive the whole pipeline while the person keeps the final
 say.
