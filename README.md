@@ -145,17 +145,17 @@ my skills map. **Resume Studio** is where I apply: every line of a tailored CV m
 through **MCP**: Resume Studio is a client of my own Tremplin, with a scoped token and Tremplin's access levels.
 
 ```text
-① SYNC — what I learn becomes evidence I can confirm
-   resume-studio ──▶ tremplin   skill_transfer_list_proofs
-                 ◀──            my learning record
-   resume-studio                PROPOSED claims · skips what already came from my CV
-                                a program in progress reads "currently following"
+1. SYNC: what I learn becomes evidence I can confirm
+   resume-studio  --->  tremplin   skill_transfer_list_proofs
+   resume-studio  <---             my learning record
+   resume-studio                   PROPOSED claims, skipping what came from my CV
+                                   a program in progress reads "currently following"
 
-② PLAN THE GAP — what a job asks for becomes a learning plan
-   resume-studio ──▶ tremplin   postings_write_posting     the job, stored as data
-                                gap_get_gap                my skills vs its requirements
-                                gap_plan_missing_skills    up to 10 missing skills
-                 ◀──            a proposal for my program, waiting for my OK
+2. PLAN THE GAP: what a job asks for becomes a learning plan
+   resume-studio  --->  tremplin   postings_write_posting    the job, stored as data
+                                   gap_get_gap               my skills vs its requirements
+                                   gap_plan_missing_skills   up to 10 missing skills
+   resume-studio  <---             a proposal for my program, waiting for my OK
 ```
 
 > [!NOTE]
