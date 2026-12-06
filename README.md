@@ -134,6 +134,35 @@ say.
 </tr>
 </table>
 
+### 🔗 Tremplin × Resume Studio — learn it, prove it, apply with it
+
+<p align="center">
+  <img src="assets/tremplin-resume-studio.svg" width="100%" alt="Tremplin on the left, Resume Studio on the right. An arc carries what you learn to Resume Studio as proposed evidence; a second arc carries what a job asks for back to Tremplin as a learning plan. Both go through MCP with a scoped token.">
+</p>
+
+Two apps, one loop. **Tremplin** is where I learn: agents plan the path, write and check the lessons, quiz me and keep
+my skills map. **Resume Studio** is where I apply: every line of a tailored CV must cite a fact I confirmed. They talk
+through **MCP**: Resume Studio is a client of my own Tremplin, with a scoped token and Tremplin's access levels.
+
+```text
+① SYNC — what I learn becomes evidence I can confirm
+   resume-studio ──▶ tremplin   skill_transfer_list_proofs
+                 ◀──            my learning record
+   resume-studio                PROPOSED claims · skips what already came from my CV
+                                a program in progress reads "currently following"
+
+② PLAN THE GAP — what a job asks for becomes a learning plan
+   resume-studio ──▶ tremplin   postings_write_posting     the job, stored as data
+                                gap_get_gap                my skills vs its requirements
+                                gap_plan_missing_skills    up to 10 missing skills
+                 ◀──            a proposal for my program, waiting for my OK
+```
+
+> [!NOTE]
+> Nothing crosses on its own authority. A synced fact stays **proposed** until I confirm it in Resume Studio, a program change
+> waits for my approval in Tremplin, and nothing is ever sent to an employer. Apply → find a gap → learn it → it comes
+> back as evidence → a stronger CV that is still true.
+
 ### 🌒 Living worlds — simulations, not animations
 
 Small invented worlds that keep running whether you watch or not.

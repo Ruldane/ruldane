@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="title desc">
+  <title id="title">Tremplin and Resume Studio, connected through MCP</title>
+  <desc id="desc">Tremplin, the learning platform, sends the learning record to Resume Studio, where it becomes proposed evidence the candidate confirms. Resume Studio sends the missing skills of an application back to Tremplin, which proposes a learning plan.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E5E55"/>
+      <stop offset="1" stop-color="#0A3F3A"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B2F8F"/>
+      <stop offset="1" stop-color="#261E5E"/>
+    </linearGradient>
+    <linearGradient id="flowA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2BB3A0"/>
+      <stop offset="1" stop-color="#8B85FF"/>
+    </linearGradient>
+    <linearGradient id="flowB" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#8B85FF"/>
+      <stop offset="1" stop-color="#2BB3A0"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1F2A3C"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .h { font-size: 26px; font-weight: 700; fill: #FFFFFF; }
+    .sub { font-size: 13px; fill: #C7D2FE; letter-spacing: .4px; }
+    .subT { font-size: 13px; fill: #B9EDE5; letter-spacing: .4px; }
+    .row { font-size: 14px; fill: #F3F4F6; }
+    .tag { font-size: 12px; font-weight: 600; fill: #E5E7EB; letter-spacing: 1.2px; }
+    .lbl { font-size: 13px; font-weight: 600; fill: #E5E7EB; }
+    .mono { font-family: "Cascadia Code", Consolas, "SFMono-Regular", Menlo, monospace; font-size: 11.5px; fill: #9CA3AF; }
+    .step { font-size: 13px; fill: #E5E7EB; }
+    .track { fill: none; stroke: #263247; stroke-width: 3; }
+    .flow { fill: none; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 2 14; animation: dash 1.4s linear infinite; }
+    .comet { fill: none; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 26 560; filter: url(#glow); animation: comet 3.2s cubic-bezier(.45,.05,.55,.95) infinite; }
+    .comet.late { animation-delay: 1.6s; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 480px 262px; }
+    .blink { animation: blink 3.2s ease-in-out infinite; }
+    @keyframes dash { to { stroke-dashoffset: -32; } }
+    @keyframes comet { from { stroke-dashoffset: 26; } to { stroke-dashoffset: -330; } }
+    @keyframes pulse { 0%, 100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+    @keyframes blink { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .comet, .pulse, .blink { animation: none; }
+      .comet { opacity: 0; }
+    }
+  </style>
+
+  <rect width="960" height="540" rx="22" fill="url(#bg)"/>
+  <rect width="960" height="540" rx="22" fill="url(#dots)"/>
+
+  <!-- Tremplin card -->
+  <g>
+    <rect x="30" y="34" width="300" height="372" rx="18" fill="url(#teal)" stroke="#2BB3A0" stroke-opacity=".6"/>
+    <text x="54" y="70" class="tag">LEARN</text>
+    <text x="54" y="104" class="h">Tremplin</text>
+    <text x="54" y="127" class="subT">a learning platform run by AI agents</text>
+    <g class="row">
+      <rect x="50" y="148" width="260" height="38" rx="10" fill="#0B2E2A" stroke="#2BB3A0" stroke-opacity=".35"/>
+      <circle cx="68" cy="167" r="5" fill="#2BB3A0"/>
+      <text x="84" y="172">Learning Council plans a path</text>
+      <rect x="50" y="194" width="260" height="38" rx="10" fill="#0B2E2A" stroke="#2BB3A0" stroke-opacity=".35"/>
+      <circle cx="68" cy="213" r="5" fill="#2BB3A0"/>
+      <text x="84" y="218">Lesson Factory writes and checks</text>
+      <rect x="50" y="240" width="260" height="38" rx="10" fill="#0B2E2A" stroke="#2BB3A0" stroke-opacity=".35"/>
+      <circle cx="68" cy="259" r="5" fill="#2BB3A0"/>
+      <text x="84" y="264">Quizzes · IDE · podcast · review</text>
+      <rect x="50" y="286" width="260" height="38" rx="10" fill="#0B2E2A" stroke="#2BB3A0" stroke-opacity=".35"/>
+      <circle cx="68" cy="305" r="5" fill="#2BB3A0"/>
+      <text x="84" y="310">Postings and skill-gap analysis</text>
+      <rect x="50" y="332" width="260" height="38" rx="10" fill="#0B2E2A" stroke="#F59E0B" stroke-opacity=".7"/>
+      <circle cx="68" cy="351" r="5" fill="#F59E0B" class="blink"/>
+      <text x="84" y="356">MCP server · 411 actions</text>
+    </g>
+  </g>
+
+  <!-- Resume Studio card -->
+  <g>
+    <rect x="630" y="34" width="300" height="372" rx="18" fill="url(#violet)" stroke="#8B85FF" stroke-opacity=".6"/>
+    <text x="654" y="70" class="tag">APPLY</text>
+    <text x="654" y="104" class="h">Resume Studio</text>
+    <text x="654" y="127" class="sub">an evidence-led CV studio</text>
+    <g class="row">
+      <rect x="650" y="148" width="260" height="38" rx="10" fill="#1E1850" stroke="#8B85FF" stroke-opacity=".35"/>
+      <circle cx="668" cy="167" r="5" fill="#8B85FF"/>
+      <text x="684" y="172">Evidence claims you confirm</text>
+      <rect x="650" y="194" width="260" height="38" rx="10" fill="#1E1850" stroke="#8B85FF" stroke-opacity=".35"/>
+      <circle cx="668" cy="213" r="5" fill="#8B85FF"/>
+      <text x="684" y="218">Requirement matching per offer</text>
+      <rect x="650" y="240" width="260" height="38" rx="10" fill="#1E1850" stroke="#8B85FF" stroke-opacity=".35"/>
+      <circle cx="668" cy="259" r="5" fill="#8B85FF"/>
+      <text x="684" y="264">Tailored CV: every change cites</text>
+      <rect x="650" y="286" width="260" height="38" rx="10" fill="#1E1850" stroke="#8B85FF" stroke-opacity=".35"/>
+      <circle cx="668" cy="305" r="5" fill="#8B85FF"/>
+      <text x="684" y="310">Hard 2-page limit, measured</text>
+      <rect x="650" y="332" width="260" height="38" rx="10" fill="#1E1850" stroke="#F59E0B" stroke-opacity=".7"/>
+      <circle cx="668" cy="351" r="5" fill="#F59E0B" class="blink"/>
+      <text x="684" y="356">MCP client of your Tremplin</text>
+    </g>
+  </g>
+
+  <!-- Flow 1: Tremplin -> Resume Studio (learning record becomes proposed evidence) -->
+  <path class="track" d="M330,168 C420,92 540,92 630,168"/>
+  <path class="flow" stroke="url(#flowA)" d="M330,168 C420,92 540,92 630,168"/>
+  <path class="comet" stroke="#5EEAD4" d="M330,168 C420,92 540,92 630,168"/>
+  <text x="480" y="70" text-anchor="middle" class="lbl">what you learn → proposed evidence</text>
+  <text x="480" y="92" text-anchor="middle" class="mono">skill_transfer_list_proofs</text>
+
+  <!-- Flow 2: Resume Studio -> Tremplin (missing skills become a learning plan) -->
+  <path class="track" d="M630,356 C540,432 420,432 330,356"/>
+  <path class="flow" stroke="url(#flowB)" d="M630,356 C540,432 420,432 330,356"/>
+  <path class="comet late" stroke="#A5A1FF" d="M630,356 C540,432 420,432 330,356"/>
+  <text x="480" y="458" text-anchor="middle" class="lbl">what a job asks for → a learning plan</text>
+  <text x="480" y="436" text-anchor="middle" class="mono">postings_write_posting · gap_plan_missing_skills</text>
+
+  <!-- MCP hub -->
+  <g class="pulse">
+    <rect x="376" y="230" width="208" height="64" rx="32" fill="#0B1220" stroke="#F59E0B" stroke-width="2"/>
+  </g>
+  <text x="480" y="257" text-anchor="middle" class="lbl" style="fill:#FCD34D">MCP</text>
+  <text x="480" y="277" text-anchor="middle" class="mono">scoped token · levels 1–3</text>
+
+  <!-- The loop -->
+  <rect x="30" y="478" width="900" height="44" rx="22" fill="#0F172A" stroke="#334155"/>
+  <text x="480" y="505" text-anchor="middle" class="step">apply  →  find a gap  →  learn it in Tremplin  →  it comes back as evidence  →  a stronger CV that is still true</text>
+</svg>
