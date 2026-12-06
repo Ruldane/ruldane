@@ -144,18 +144,31 @@ Two apps, one loop. **Tremplin** is where I learn: agents plan the path, write a
 my skills map. **Resume Studio** is where I apply: every line of a tailored CV must cite a fact I confirmed. They talk
 through **MCP**: Resume Studio is a client of my own Tremplin, with a scoped token and Tremplin's access levels.
 
-```text
-1. SYNC: what I learn becomes evidence I can confirm
-   resume-studio  --->  tremplin   skill_transfer_list_proofs
-   resume-studio  <---             my learning record
-   resume-studio                   PROPOSED claims, skipping what came from my CV
-                                   a program in progress reads "currently following"
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Me as 👤 Me
+    participant RS as 📄 Resume Studio
+    participant TP as 🎓 Tremplin (MCP)
 
-2. PLAN THE GAP: what a job asks for becomes a learning plan
-   resume-studio  --->  tremplin   postings_write_posting    the job, stored as data
-                                   gap_get_gap               my skills vs its requirements
-                                   gap_plan_missing_skills   up to 10 missing skills
-   resume-studio  <---             a proposal for my program, waiting for my OK
+    rect rgba(43, 179, 160, 0.12)
+    Note over RS,TP: 1 · SYNC: what I learn becomes evidence I can confirm
+    RS->>TP: skill_transfer_list_proofs
+    TP-->>RS: my learning record (quizzes, study sessions, programs)
+    RS->>RS: PROPOSED claims, skipping what came from my CV<br/>a program in progress reads "currently following"
+    RS-->>Me: new facts to review
+    Me->>RS: confirm or reject each one
+    end
+
+    rect rgba(139, 133, 255, 0.12)
+    Note over RS,TP: 2 · PLAN THE GAP: what a job asks for becomes a learning plan
+    RS->>TP: postings_write_posting (the job, stored as data)
+    RS->>TP: postings_relaunch_gap
+    RS->>TP: gap_get_gap (my skills vs its requirements)
+    RS->>TP: gap_plan_missing_skills (up to 10 missing skills)
+    TP-->>Me: a proposal for my program
+    Me->>TP: approve it in Tremplin
+    end
 ```
 
 > [!NOTE]
